@@ -1,14 +1,14 @@
 {
-  "versionCode": 13,
-  "versionName": "3.8",
-  "apkFile": "TankWar-3.8.apk",
-  "apkUrl": "https://dakytank.github.io/tankwar-updates/TankWar-3.8.apk",
+  "versionCode": 17,
+  "versionName": "4.2",
+  "apkFile": "TankWar-4.2.apk",
+  "apkUrl": "https://dakytank.github.io/tankwar-updates/TankWar-4.2.apk",
   "apkUrls": [
-    "https://dakytank.github.io/tankwar-updates/TankWar-3.8.apk",
-    "https://cdn.jsdelivr.net/gh/dakytank/tankwar-updates@main/TankWar-3.8.apk",
-    "https://raw.githubusercontent.com/dakytank/tankwar-updates/main/TankWar-3.8.apk"
+    "https://dakytank.github.io/tankwar-updates/TankWar-4.2.apk",
+    "https://cdn.jsdelivr.net/gh/dakytank/tankwar-updates@main/TankWar-4.2.apk",
+    "https://raw.githubusercontent.com/dakytank/tankwar-updates/main/TankWar-4.2.apk"
   ],
-  "size": 1550402,
-  "sha256": "27622a0c05f1535f7bd7fb967d6a3d78f766e6aba76bfdbddcdd1aa0a9040048",
-  "notes": "1. 悬赏通缉调整为 10 只 BOSS 连战：10 只全清拿全额赏金，中途退出或阵亡赏金减半\n2. 悬赏改为免费进入、可反复挑战（不再消耗悬赏令）\n3. 悬赏 BOSS 新增高级装备掉落：装备等级 +3，按轮次保底精良/稀有/史诗，第 10 只必掉 2 件\n4. 悬赏 BOSS 血量/子弹伤害随轮次提升（第 1~10 只血量 ×1~×3.4，子弹 ×1~×1.5）"
+  "size": 1564090,
+  "sha256": "6c99eac7356bc25a2f9639a9b8374601cf5e7fb01159abc53d82cf8746acdda3",
+  "notes": "1. 4.2 2.5D 视觉升级：砖墙/钢墙/白金墙/黄金墙全部重做为立体块，坦克、地形、基地、掉落物同步立体化\n2. 4.1 坦克晶核改为可吃 3 个：形态 1~4，血量 ×1/×1.10/×1.20/×1.35，弹道 +0/+1/+2/+3，新增四管形态「四管炎龙」\n3. 4.0 分解装备只产出强化材料，强化只消耗金币+强化材料；装备说明不再显示公式；BOSS 与悬赏 BOSS 新增「强化材料包」掉落"
 }
