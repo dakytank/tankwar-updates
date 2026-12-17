@@ -1,14 +1,14 @@
 {
-  "versionCode": 12,
-  "versionName": "3.7",
-  "apkFile": "TankWar-3.7.apk",
-  "apkUrl": "https://dakytank.github.io/tankwar-updates/TankWar-3.7.apk",
+  "versionCode": 13,
+  "versionName": "3.8",
+  "apkFile": "TankWar-3.8.apk",
+  "apkUrl": "https://dakytank.github.io/tankwar-updates/TankWar-3.8.apk",
   "apkUrls": [
-    "https://dakytank.github.io/tankwar-updates/TankWar-3.7.apk",
-    "https://cdn.jsdelivr.net/gh/dakytank/tankwar-updates@main/TankWar-3.7.apk",
-    "https://raw.githubusercontent.com/dakytank/tankwar-updates/main/TankWar-3.7.apk"
+    "https://dakytank.github.io/tankwar-updates/TankWar-3.8.apk",
+    "https://cdn.jsdelivr.net/gh/dakytank/tankwar-updates@main/TankWar-3.8.apk",
+    "https://raw.githubusercontent.com/dakytank/tankwar-updates/main/TankWar-3.8.apk"
   ],
-  "size": 1549274,
-  "sha256": "7dab0b9a312dce4da8341de6dcbe2b687ff92b758c1c1a21594d0441807b7de9",
-  "notes": "1. 更新服务器迁移到新账号 dakytank，更新地址同步切换\n2. App 内自动检查更新、下载校验、覆盖安装全流程保持可用（3.6 全部功能保留）\n3. 优化更新线路：GitHub Pages → jsDelivr → raw 三条线路自动切换"
+  "size": 1550402,
+  "sha256": "27622a0c05f1535f7bd7fb967d6a3d78f766e6aba76bfdbddcdd1aa0a9040048",
+  "notes": "1. 悬赏通缉调整为 10 只 BOSS 连战：10 只全清拿全额赏金，中途退出或阵亡赏金减半\n2. 悬赏改为免费进入、可反复挑战（不再消耗悬赏令）\n3. 悬赏 BOSS 新增高级装备掉落：装备等级 +3，按轮次保底精良/稀有/史诗，第 10 只必掉 2 件\n4. 悬赏 BOSS 血量/子弹伤害随轮次提升（第 1~10 只血量 ×1~×3.4，子弹 ×1~×1.5）"
 }
