@@ -1,0 +1,14 @@
+{
+  "versionCode": 10,
+  "versionName": "3.5",
+  "apkFile": "TankWar-3.5.apk",
+  "apkUrl": "https://1064741387-cpu.github.io/tankwar-updates/TankWar-3.5.apk",
+  "apkUrls": [
+    "https://1064741387-cpu.github.io/tankwar-updates/TankWar-3.5.apk",
+    "https://cdn.jsdelivr.net/gh/1064741387-cpu/tankwar-updates@main/TankWar-3.5.apk",
+    "https://raw.githubusercontent.com/1064741387-cpu/tankwar-updates/main/TankWar-3.5.apk"
+  ],
+  "size": 1533945,
+  "sha256": "6f9d8c44d37ed9b1a79b86c087f57f5d6dab612b383cc9e4fbd9051eac2ff5b1",
+  "notes": "1. 每关 S/SS/SSS 评分，评分越高金币越多（S×1.0 / SS×1.6 / SSS×2.4）\n2. 金币系统：小怪 +5、精英 +50、BOSS +500\n3. 装备强化重做：+50 上限，金币+强化晶石，失败不掉级返还晶石，3 连败必成\n4. 金币副本「BOSS 悬赏连战」：连战 3 只强化 BOSS，赏金逐只翻倍，可撤退落袋"
+}
