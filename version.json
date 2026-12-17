@@ -1,14 +1,14 @@
 {
-  "versionCode": 11,
-  "versionName": "3.6",
-  "apkFile": "TankWar-3.6.apk",
-  "apkUrl": "https://1064741387-cpu.github.io/tankwar-updates/TankWar-3.6.apk",
+  "versionCode": 12,
+  "versionName": "3.7",
+  "apkFile": "TankWar-3.7.apk",
+  "apkUrl": "https://dakytank.github.io/tankwar-updates/TankWar-3.7.apk",
   "apkUrls": [
-    "https://1064741387-cpu.github.io/tankwar-updates/TankWar-3.6.apk",
-    "https://cdn.jsdelivr.net/gh/1064741387-cpu/tankwar-updates@main/TankWar-3.6.apk",
-    "https://raw.githubusercontent.com/1064741387-cpu/tankwar-updates/main/TankWar-3.6.apk"
+    "https://dakytank.github.io/tankwar-updates/TankWar-3.7.apk",
+    "https://cdn.jsdelivr.net/gh/dakytank/tankwar-updates@main/TankWar-3.7.apk",
+    "https://raw.githubusercontent.com/dakytank/tankwar-updates/main/TankWar-3.7.apk"
   ],
-  "size": 1554077,
-  "sha256": "fefd9d1135a803e70dcb687449101ddb4321f75fbf6e55278e83be001b071a79",
-  "notes": "1. 新增 App 内自动检查更新：每次进入主菜单静默检查，有新版本弹出更新窗口\n2. 主菜单新增「当前版本 v3.6」与「🔄 检查更新」按钮，发现新版本会亮 NEW 标记\n3. 一键下载新安装包：GitHub Pages → jsDelivr → raw 三条线路自动切换，实时显示百分比进度\n4. 下载完成自动校验 SHA-256，校验不通过自动换线下重试\n5. 自动调起系统安装器覆盖升级：旧版本无需卸载，存档/金币/装备全部保留（首次会引导开启「安装未知应用」）"
+  "size": 1549274,
+  "sha256": "7dab0b9a312dce4da8341de6dcbe2b687ff92b758c1c1a21594d0441807b7de9",
+  "notes": "1. 更新服务器迁移到新账号 dakytank，更新地址同步切换\n2. App 内自动检查更新、下载校验、覆盖安装全流程保持可用（3.6 全部功能保留）\n3. 优化更新线路：GitHub Pages → jsDelivr → raw 三条线路自动切换"
 }
