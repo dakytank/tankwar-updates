@@ -1,14 +1,14 @@
 {
-  "versionCode": 10,
-  "versionName": "3.5",
-  "apkFile": "TankWar-3.5.apk",
-  "apkUrl": "https://1064741387-cpu.github.io/tankwar-updates/TankWar-3.5.apk",
+  "versionCode": 11,
+  "versionName": "3.6",
+  "apkFile": "TankWar-3.6.apk",
+  "apkUrl": "https://1064741387-cpu.github.io/tankwar-updates/TankWar-3.6.apk",
   "apkUrls": [
-    "https://1064741387-cpu.github.io/tankwar-updates/TankWar-3.5.apk",
-    "https://cdn.jsdelivr.net/gh/1064741387-cpu/tankwar-updates@main/TankWar-3.5.apk",
-    "https://raw.githubusercontent.com/1064741387-cpu/tankwar-updates/main/TankWar-3.5.apk"
+    "https://1064741387-cpu.github.io/tankwar-updates/TankWar-3.6.apk",
+    "https://cdn.jsdelivr.net/gh/1064741387-cpu/tankwar-updates@main/TankWar-3.6.apk",
+    "https://raw.githubusercontent.com/1064741387-cpu/tankwar-updates/main/TankWar-3.6.apk"
   ],
-  "size": 1533945,
-  "sha256": "6f9d8c44d37ed9b1a79b86c087f57f5d6dab612b383cc9e4fbd9051eac2ff5b1",
-  "notes": "1. 每关 S/SS/SSS 评分，评分越高金币越多（S×1.0 / SS×1.6 / SSS×2.4）\n2. 金币系统：小怪 +5、精英 +50、BOSS +500\n3. 装备强化重做：+50 上限，金币+强化晶石，失败不掉级返还晶石，3 连败必成\n4. 金币副本「BOSS 悬赏连战」：连战 3 只强化 BOSS，赏金逐只翻倍，可撤退落袋"
+  "size": 1554077,
+  "sha256": "fefd9d1135a803e70dcb687449101ddb4321f75fbf6e55278e83be001b071a79",
+  "notes": "1. 新增 App 内自动检查更新：每次进入主菜单静默检查，有新版本弹出更新窗口\n2. 主菜单新增「当前版本 v3.6」与「🔄 检查更新」按钮，发现新版本会亮 NEW 标记\n3. 一键下载新安装包：GitHub Pages → jsDelivr → raw 三条线路自动切换，实时显示百分比进度\n4. 下载完成自动校验 SHA-256，校验不通过自动换线下重试\n5. 自动调起系统安装器覆盖升级：旧版本无需卸载，存档/金币/装备全部保留（首次会引导开启「安装未知应用」）"
 }
