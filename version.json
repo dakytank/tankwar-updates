@@ -1,12 +1,12 @@
 {
-  "versionCode": 1021,
-  "versionName": "10.21",
-  "apkFile": "TankWar-10.21.apk",
-  "apkUrl": "https://github.com/dakytank/tankwar-updates/releases/download/v10.21/TankWar-10.21.apk",
+  "versionCode": 1022,
+  "versionName": "10.22",
+  "apkFile": "TankWar-10.22.apk",
+  "apkUrl": "https://github.com/dakytank/tankwar-updates/releases/download/v10.22/TankWar-10.22.apk",
   "apkUrls": [
-    "https://github.com/dakytank/tankwar-updates/releases/download/v10.21/TankWar-10.21.apk"
+    "https://github.com/dakytank/tankwar-updates/releases/download/v10.22/TankWar-10.22.apk"
   ],
-  "size": 79007457,
-  "sha256": "502fc9811c7a449eda522ac34cf005e69c80aedfc0232dce4d34a46f62be7e6e",
-  "notes": "1. v10.21 装备套装效果实战生效：增伤/暴击、额外弹道、减伤、护盾、生命上限与回复、移速、免死全部接入主战车与副战车\n2. 正式战斗接入 60 张主题地图、S-E 追踪导弹、机关枪副炮与 5 槽装备体系（套装 3 件起生效）\n3. 新增音效、第 5 波要塞 BOSS、战斗结算与掉落入库；修复 APK 体积异常（277MB → 75MB）"
+  "size": 79018017,
+  "sha256": "218b2c35a63fac6e7523ed147e7bd073d64be0e6558d851d06412d1ae3afd619",
+  "notes": "1. 装备仓库：左侧装配目标栏向右加宽，槽位与战车信息更宽松，支持向下滚动查看完整内容\n2. 装备强化：修复「强化成功率」文字上下堆叠，属性行改为四列单行显示\n3. 大地图：移除右上角一键扫荡入口\n4. 更多主页：重做 Bento 卡片布局，新增当前追踪、主线/支线进度与驾驶员图鉴入口\n5. 剧情任务：主线扩充至 21 章、支线扩充至 20 项（共 41 个任务），任务界面重做，新增分类筛选、进度条、奖励图标与已领取奖励总览"
 }
