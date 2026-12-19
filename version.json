@@ -1,14 +1,12 @@
 {
-  "versionCode": 17,
-  "versionName": "4.2",
-  "apkFile": "TankWar-4.2.apk",
-  "apkUrl": "https://dakytank.github.io/tankwar-updates/TankWar-4.2.apk",
+  "versionCode": 1021,
+  "versionName": "10.21",
+  "apkFile": "TankWar-10.21.apk",
+  "apkUrl": "https://github.com/dakytank/tankwar-updates/releases/download/v10.21/TankWar-10.21.apk",
   "apkUrls": [
-    "https://dakytank.github.io/tankwar-updates/TankWar-4.2.apk",
-    "https://cdn.jsdelivr.net/gh/dakytank/tankwar-updates@main/TankWar-4.2.apk",
-    "https://raw.githubusercontent.com/dakytank/tankwar-updates/main/TankWar-4.2.apk"
+    "https://github.com/dakytank/tankwar-updates/releases/download/v10.21/TankWar-10.21.apk"
   ],
-  "size": 1564090,
-  "sha256": "6c99eac7356bc25a2f9639a9b8374601cf5e7fb01159abc53d82cf8746acdda3",
-  "notes": "1. 4.2 2.5D 视觉升级：砖墙/钢墙/白金墙/黄金墙全部重做为立体块，坦克、地形、基地、掉落物同步立体化\n2. 4.1 坦克晶核改为可吃 3 个：形态 1~4，血量 ×1/×1.10/×1.20/×1.35，弹道 +0/+1/+2/+3，新增四管形态「四管炎龙」\n3. 4.0 分解装备只产出强化材料，强化只消耗金币+强化材料；装备说明不再显示公式；BOSS 与悬赏 BOSS 新增「强化材料包」掉落"
+  "size": 79007457,
+  "sha256": "502fc9811c7a449eda522ac34cf005e69c80aedfc0232dce4d34a46f62be7e6e",
+  "notes": "1. v10.21 装备套装效果实战生效：增伤/暴击、额外弹道、减伤、护盾、生命上限与回复、移速、免死全部接入主战车与副战车\n2. 正式战斗接入 60 张主题地图、S-E 追踪导弹、机关枪副炮与 5 槽装备体系（套装 3 件起生效）\n3. 新增音效、第 5 波要塞 BOSS、战斗结算与掉落入库；修复 APK 体积异常（277MB → 75MB）"
 }
