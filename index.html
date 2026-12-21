@@ -3,26 +3,38 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>坦克大战 TankWar 更新站</title>
+<title>赤红重坦 TankWar 下载站</title>
 <style>
-  body{margin:0;background:#0f1420;color:#e8ecf5;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh}
-  .card{width:min(92vw,480px);background:#182033;border:1px solid #2a3754;border-radius:18px;padding:28px 24px;box-shadow:0 12px 40px rgba(0,0,0,.4)}
+  body{margin:0;background:#0f1420;color:#e8ecf5;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;padding:24px 0;box-sizing:border-box}
+  .card{width:min(92vw,520px);background:#182033;border:1px solid #2a3754;border-radius:18px;padding:28px 24px;box-shadow:0 12px 40px rgba(0,0,0,.4)}
   h1{margin:0 0 6px;font-size:24px}
   .ver{color:#6fe3a1;font-weight:700;font-size:15px;margin-bottom:16px}
   ul{padding-left:20px;line-height:1.75;font-size:14px;color:#c5cfe3;margin:0 0 22px}
-  a.btn{display:block;text-align:center;background:linear-gradient(135deg,#3b82f6,#22c55e);color:#fff;text-decoration:none;font-weight:700;padding:14px;border-radius:12px;font-size:16px}
-  a.mirror{display:block;text-align:center;color:#8fb3ff;font-size:13px;margin-top:12px;text-decoration:none}
-  .tip{font-size:12px;color:#7d8aa5;margin-top:16px;line-height:1.6}
+  h2{font-size:16px;margin:26px 0 10px;color:#ffd27a;border-top:1px solid #2a3754;padding-top:20px}
+  a.btn{display:block;text-align:center;background:linear-gradient(135deg,#3b82f6,#22c55e);color:#fff;text-decoration:none;font-weight:700;padding:14px;border-radius:12px;font-size:16px;margin-bottom:10px}
+  a.btn.alt{background:linear-gradient(135deg,#b45309,#dc2626)}
+  a.btn.web{background:linear-gradient(135deg,#7c3aed,#2563eb)}
+  a.mirror{display:block;text-align:center;color:#8fb3ff;font-size:13px;margin-top:10px;text-decoration:none}
+  .tip{font-size:12px;color:#7d8aa5;margin-top:16px;line-height:1.7}
+  .qr{display:flex;align-items:center;gap:16px;margin:12px 0 6px}
+  .qr img{width:140px;height:140px;background:#fff;border-radius:12px;padding:6px;box-sizing:border-box}
+  .qr div{font-size:13px;color:#c5cfe3;line-height:1.8}
 </style>
 </head>
 <body>
 <div class="card">
-  <h1>坦克大战 TankWar</h1>
-  <div class="ver">最新版本：10.22（versionCode 1022）· 支持 App 内自动更新</div>
-  <ul><li>装备仓库：左侧装配目标栏向右加宽，支持向下滚动查看完整内容</li><li>装备强化：强化成功率单行显示，属性行四列排版</li><li>大地图：移除右上角一键扫荡入口</li><li>更多主页：全新 Bento 布局，新增当前追踪、主线/支线进度</li><li>剧情任务：主线 21 章 + 支线 20 项（共 41 个任务），全新任务界面与奖励总览</li></ul>
-  <a class="btn" href="https://github.com/dakytank/tankwar-updates/releases/download/v10.22/TankWar-10.22.apk" download>下载安装 TankWar 10.22（APK）</a>
+  <h1>赤红重坦 TankWar</h1>
+  <div class="ver">最新版本：13.11（versionCode 1377）· 支持 App 内自动更新</div>
+  <ul><li>新增 BOSS 挑战模式：20 只 BOSS（B-01 ~ B-20）分阶段技能、破盾/护盾/召唤机制齐全；每日 5 次挑战，首通双倍掉落</li><li>BOSS 血量与普攻改为按当前编队战力自适应：新手 212 战力打 B-01 约 28 秒，告别满配标定导致新手打不动的问题；顶配数值不变</li><li>BOSS 走位/闪避强化：近身高机动环绕、周期换向、侦测弹道侧闪；技能冷却缩短，首领拥有控制抗性</li><li>战斗顶部新增「作战时间」计时器，从 00:00 正常走字</li><li>90 张战车/驾驶员/装备 3D 风格重绘；新增赤红涂装与五系主炮、九套橙红专属弹道</li><li>装备仓库、套装强化、驾驶员招募、伙伴营地、图鉴等界面全面重做；新增钻石货币与 CDK 兑换</li><li>60 张严格网格 3D 战场：水域、桥梁、掩体、火焰地形，Three.js 真 3D 渲染</li><li>新增 App 内自动更新：检测到新版本可直接下载安装，存档保留</li></ul>
+  <h2>安卓 Android</h2>
+  <a class="btn" href="https://github.com/dakytank/tankwar-updates/releases/download/v13.11/TankWar-13.11.apk" download>下载正式版赤红重坦 v13.11（APK）</a>
+  <a class="btn alt" href="https://github.com/dakytank/tankwar-updates/releases/download/v13.11/TankWar-13.11-BossAll.apk" download>下载 BOSS 全开测试包 v13.11（20 只 BOSS 全开 + 全图 + 顶配）</a>
   <a class="mirror" href="version.json">查看 version.json（App 更新检查用）</a>
-  <div class="tip">大小：79,018,017 字节（75.4 MB）· SHA-256：218b2c35…d619<br>覆盖安装无需卸载旧版，存档保留。安装包存放在本仓库 Release（v10.22）附件中。</div>
+  <div class="tip">正式包大小：141,991,513 字节（135.4 MB）· SHA-256：5cb2511e…2e47<br>覆盖安装无需卸载旧版，存档保留。安装包存放在本仓库 Release（v13.11）附件中。</div>
+  <h2>苹果 iPhone / 网页版（免安装）</h2>
+  <a class="btn web" href="https://dakytank.github.io/tankwar-h5/">打开网页版赤红重坦</a>
+  <div class="qr"><img src="h5-qr.png" alt="手机扫码打开网页版"><div>手机扫码打开：<br>iPhone 用 Safari 打开后点底部「分享 ⬆」→「添加到主屏幕」，桌面就有赤红重坦图标，全屏横屏游玩，支持离线缓存。</div></div>
+  <div class="tip">网页版与安卓 v13.11 同版本；首次打开需加载约 138MB 资源，建议 Wi-Fi。微信内置浏览器请点右上角「…」→ 在 Safari / 浏览器中打开。</div>
 </div>
 </body>
 </html>

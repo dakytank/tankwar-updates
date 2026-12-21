@@ -1,12 +1,12 @@
 {
-  "versionCode": 1022,
-  "versionName": "10.22",
-  "apkFile": "TankWar-10.22.apk",
-  "apkUrl": "https://github.com/dakytank/tankwar-updates/releases/download/v10.22/TankWar-10.22.apk",
+  "versionCode": 1377,
+  "versionName": "13.11",
+  "apkFile": "TankWar-13.11.apk",
+  "apkUrl": "https://github.com/dakytank/tankwar-updates/releases/download/v13.11/TankWar-13.11.apk",
   "apkUrls": [
-    "https://github.com/dakytank/tankwar-updates/releases/download/v10.22/TankWar-10.22.apk"
+    "https://github.com/dakytank/tankwar-updates/releases/download/v13.11/TankWar-13.11.apk"
   ],
-  "size": 79018017,
-  "sha256": "218b2c35a63fac6e7523ed147e7bd073d64be0e6558d851d06412d1ae3afd619",
-  "notes": "1. 装备仓库：左侧装配目标栏向右加宽，槽位与战车信息更宽松，支持向下滚动查看完整内容\n2. 装备强化：修复「强化成功率」文字上下堆叠，属性行改为四列单行显示\n3. 大地图：移除右上角一键扫荡入口\n4. 更多主页：重做 Bento 卡片布局，新增当前追踪、主线/支线进度与驾驶员图鉴入口\n5. 剧情任务：主线扩充至 21 章、支线扩充至 20 项（共 41 个任务），任务界面重做，新增分类筛选、进度条、奖励图标与已领取奖励总览"
+  "size": 141991513,
+  "sha256": "5cb2511e94693dd666698737bae38ea3a8066b0186cf7da08f53612c32b72e47",
+  "notes": "1. 新增 BOSS 挑战模式：20 只 BOSS（B-01 ~ B-20）分阶段技能、破盾/护盾/召唤机制齐全；每日 5 次挑战，首通双倍掉落\n2. BOSS 血量与普攻改为按当前编队战力自适应：新手 212 战力打 B-01 约 28 秒，告别满配标定导致新手打不动的问题；顶配数值不变\n3. BOSS 走位/闪避强化：近身高机动环绕、周期换向、侦测弹道侧闪；技能冷却缩短，首领拥有控制抗性\n4. 战斗顶部新增「作战时间」计时器，从 00:00 正常走字\n5. 90 张战车/驾驶员/装备 3D 风格重绘；新增赤红涂装与五系主炮、九套橙红专属弹道\n6. 装备仓库、套装强化、驾驶员招募、伙伴营地、图鉴等界面全面重做；新增钻石货币与 CDK 兑换\n7. 60 张严格网格 3D 战场：水域、桥梁、掩体、火焰地形，Three.js 真 3D 渲染\n8. 新增 App 内自动更新：检测到新版本可直接下载安装，存档保留"
 }
