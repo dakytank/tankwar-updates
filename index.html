@@ -3,38 +3,85 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>赤红重坦 TankWar 下载站</title>
+<title>赤红重坦 TankWar v13.48 官方下载</title>
 <style>
-  body{margin:0;background:#0f1420;color:#e8ecf5;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;padding:24px 0;box-sizing:border-box}
-  .card{width:min(92vw,520px);background:#182033;border:1px solid #2a3754;border-radius:18px;padding:28px 24px;box-shadow:0 12px 40px rgba(0,0,0,.4)}
-  h1{margin:0 0 6px;font-size:24px}
-  .ver{color:#6fe3a1;font-weight:700;font-size:15px;margin-bottom:16px}
-  ul{padding-left:20px;line-height:1.75;font-size:14px;color:#c5cfe3;margin:0 0 22px}
-  h2{font-size:16px;margin:26px 0 10px;color:#ffd27a;border-top:1px solid #2a3754;padding-top:20px}
-  a.btn{display:block;text-align:center;background:linear-gradient(135deg,#3b82f6,#22c55e);color:#fff;text-decoration:none;font-weight:700;padding:14px;border-radius:12px;font-size:16px;margin-bottom:10px}
-  a.btn.alt{background:linear-gradient(135deg,#b45309,#dc2626)}
-  a.btn.web{background:linear-gradient(135deg,#7c3aed,#2563eb)}
-  a.mirror{display:block;text-align:center;color:#8fb3ff;font-size:13px;margin-top:10px;text-decoration:none}
-  .tip{font-size:12px;color:#7d8aa5;margin-top:16px;line-height:1.7}
-  .qr{display:flex;align-items:center;gap:16px;margin:12px 0 6px}
-  .qr img{width:140px;height:140px;background:#fff;border-radius:12px;padding:6px;box-sizing:border-box}
-  .qr div{font-size:13px;color:#c5cfe3;line-height:1.8}
+  :root{--bg:#080b11;--panel:#121822;--line:#2c3545;--text:#f1f4fa;--muted:#98a5b9;--red:#ff3b30;--orange:#ff9d2e;--green:#52e39a}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;background:radial-gradient(circle at 50% 0%,#3a1512 0,#170d0d 31%,var(--bg) 62%);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;display:flex;justify-content:center;padding:28px 16px 48px}
+  .wrap{width:min(94vw,760px)}
+  .hero{text-align:center;padding:8px 0 22px}
+  .kicker{display:inline-flex;align-items:center;gap:8px;padding:6px 13px;border:1px solid rgba(255,157,46,.45);border-radius:999px;color:#ffd195;font-size:12px;letter-spacing:.14em;background:rgba(255,157,46,.08)}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--orange);box-shadow:0 0 12px var(--orange)}
+  h1{margin:14px 0 4px;font-size:44px;line-height:1.05;letter-spacing:.06em;text-shadow:0 4px 0 rgba(0,0,0,.45),0 0 32px rgba(255,59,48,.35)}
+  h1 span{color:var(--red)}
+  .en{margin:2px 0 10px;color:#9ba4b5;font-size:12px;letter-spacing:.42em;text-transform:uppercase}
+  .ver{color:var(--green);font-weight:800;font-size:15px}
+  .panel{background:linear-gradient(180deg,rgba(25,32,45,.96),rgba(12,16,23,.97));border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 18px 60px rgba(0,0,0,.5)}
+  .download{display:block;text-align:center;background:linear-gradient(135deg,#ff9d2e,#ff3b30);color:#fff;text-decoration:none;font-weight:900;font-size:20px;letter-spacing:.06em;padding:17px 14px;border-radius:14px;box-shadow:0 10px 30px rgba(255,59,48,.35);border:1px solid rgba(255,255,255,.16)}
+  .download small{display:block;margin-top:5px;font-size:12px;font-weight:500;opacity:.88;letter-spacing:0}
+  .subline{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:12px;margin:10px 2px 0}
+  .subline a{color:#8fb3ff;text-decoration:none}
+  .tagrow{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:18px 0 4px}
+  .tag{padding:7px 12px;border-radius:999px;background:#1b2331;border:1px solid #303a4c;color:#dbe4f1;font-size:12px}
+  .section-title{display:flex;align-items:center;gap:10px;margin:24px 0 10px;font-size:15px;color:#ffd195;font-weight:800}
+  .section-title::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,#3a4355,transparent)}
+  ul{margin:0;padding-left:20px;line-height:1.8;color:#c8d2e2;font-size:13.5px}
+  li::marker{color:var(--orange)}
+  li b{color:#fff}
+  .h5{margin-top:22px;padding:16px;border:1px solid #3a3158;border-radius:14px;background:#171523;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .h5 div{font-size:13px;line-height:1.7;color:#cdc6e5}
+  .h5 a{color:#fff;background:linear-gradient(135deg,#7c3aed,#2563eb);text-decoration:none;padding:11px 15px;border-radius:10px;font-weight:700;font-size:13px}
+  .tip{margin-top:16px;color:#7d8aa5;font-size:12px;line-height:1.75}
+  .tip code{color:#b5c3da;word-break:break-all}
+  footer{text-align:center;color:#566176;font-size:11px;margin-top:22px;line-height:1.8}
+  @media(max-width:520px){h1{font-size:34px}.panel{padding:16px}.download{font-size:17px}}
 </style>
 </head>
 <body>
-<div class="card">
-  <h1>赤红重坦 TankWar</h1>
-  <div class="ver">最新版本：13.11（versionCode 1377）· 支持 App 内自动更新</div>
-  <ul><li>新增 BOSS 挑战模式：20 只 BOSS（B-01 ~ B-20）分阶段技能、破盾/护盾/召唤机制齐全；每日 5 次挑战，首通双倍掉落</li><li>BOSS 血量与普攻改为按当前编队战力自适应：新手 212 战力打 B-01 约 28 秒，告别满配标定导致新手打不动的问题；顶配数值不变</li><li>BOSS 走位/闪避强化：近身高机动环绕、周期换向、侦测弹道侧闪；技能冷却缩短，首领拥有控制抗性</li><li>战斗顶部新增「作战时间」计时器，从 00:00 正常走字</li><li>90 张战车/驾驶员/装备 3D 风格重绘；新增赤红涂装与五系主炮、九套橙红专属弹道</li><li>装备仓库、套装强化、驾驶员招募、伙伴营地、图鉴等界面全面重做；新增钻石货币与 CDK 兑换</li><li>60 张严格网格 3D 战场：水域、桥梁、掩体、火焰地形，Three.js 真 3D 渲染</li><li>新增 App 内自动更新：检测到新版本可直接下载安装，存档保留</li></ul>
-  <h2>安卓 Android</h2>
-  <a class="btn" href="https://github.com/dakytank/tankwar-updates/releases/download/v13.11/TankWar-13.11.apk" download>下载正式版赤红重坦 v13.11（APK）</a>
-  <a class="btn alt" href="https://github.com/dakytank/tankwar-updates/releases/download/v13.11/TankWar-13.11-BossAll.apk" download>下载 BOSS 全开测试包 v13.11（20 只 BOSS 全开 + 全图 + 顶配）</a>
-  <a class="mirror" href="version.json">查看 version.json（App 更新检查用）</a>
-  <div class="tip">正式包大小：141,991,513 字节（135.4 MB）· SHA-256：5cb2511e…2e47<br>覆盖安装无需卸载旧版，存档保留。安装包存放在本仓库 Release（v13.11）附件中。</div>
-  <h2>苹果 iPhone / 网页版（免安装）</h2>
-  <a class="btn web" href="https://dakytank.github.io/tankwar-h5/">打开网页版赤红重坦</a>
-  <div class="qr"><img src="h5-qr.png" alt="手机扫码打开网页版"><div>手机扫码打开：<br>iPhone 用 Safari 打开后点底部「分享 ⬆」→「添加到主屏幕」，桌面就有赤红重坦图标，全屏横屏游玩，支持离线缓存。</div></div>
-  <div class="tip">网页版与安卓 v13.11 同版本；首次打开需加载约 138MB 资源，建议 Wi-Fi。微信内置浏览器请点右上角「…」→ 在 Safari / 浏览器中打开。</div>
+<div class="wrap">
+  <header class="hero">
+    <div class="kicker"><i class="dot"></i> 废土钢铁军团 · 官方下载</div>
+    <h1>赤红<span>重坦</span></h1>
+    <div class="en">TANK WAR · IRON FRONT</div>
+    <div class="ver">最新正式版 v13.48 · versionCode 1415</div>
+  </header>
+
+  <main class="panel">
+    <a class="download" href="https://github.com/dakytank/tankwar-updates/releases/download/v13.48/TankWar-13.48.apk" download>
+      下载安卓正式版 v13.48（APK）
+      <small>216.74 MB · 覆盖安装保留存档 · 支持 App 内自动更新</small>
+    </a>
+    <div class="subline">
+      <span>APK 大小：227,266,517 字节</span>
+      <a href="version.json">查看 version.json</a>
+    </div>
+
+    <div class="tagrow">
+      <span class="tag">200 关战役</span><span class="tag">20 只 BOSS</span><span class="tag">35 辆战车</span><span class="tag">34 名驾驶员</span><span class="tag">3D 战场</span>
+    </div>
+
+    <div class="section-title">v13.48 更新要点</div>
+    <ul>
+      <li><b>新手流程与正式配置校准</b>：第 1 关起步、仅 T-01 铁苗、初始驾驶员与新手引导；正常包不开启任何测试开关。</li>
+      <li><b>背景音乐默认 30%</b>：BGM 与开炮、爆炸、S-E、激光等战斗音效独立控制。</li>
+      <li><b>苏晚与 T-35「银翼」</b>：第 10 关剧情入队，紫色品质 + 专属 3D 外观 + 全炮齐射。</li>
+      <li><b>BOSS 炮塔 360° 瞄准</b>：炮塔独立旋转，炮弹与技能从炮口发射；激光起点同步校准。</li>
+      <li><b>剧情与战场统一</b>：铁锈峡谷、城市废墟、沙暴荒原、霜脊雪原、天空要塞等场景逐一对应。</li>
+      <li><b>悬赏通缉海报墙</b>：通关或战力达标后揭榜，20 张通缉令与专属通缉档案。</li>
+      <li><b>战斗表现与音效</b>：移除房间金属敲击声，新增受击打击感、开火后坐力与 BOSS 立体模型。</li>
+      <li><b>装备系统扩充</b>：赤红四套装、S-E 载弹量 ×10（满配 24+80=104 发）、装备分解与强化重做。</li>
+    </ul>
+
+    <div class="h5">
+      <div><b style="color:#fff">iPhone / 安卓网页版</b><br>无需安装，手机浏览器即点即玩</div>
+      <a href="https://dakytank.github.io/tankwar-h5/">打开 H5 网页版</a>
+    </div>
+
+    <div class="tip">SHA-256：<code>7d7c4a9651e0acb7edd55ed90666e13bd3ae68a5de7918a308f56b16e0910f70</code><br>
+    安装包存放在 GitHub Release（v13.48）附件中。已安装旧版可直接覆盖安装，无需卸载，存档保留；首次安装请在系统提示时允许「安装未知来源应用」。</div>
+  </main>
+
+  <footer>赤红重坦 TankWar · 本地单机 · 离线可玩<br>© 2026 dakytank</footer>
 </div>
 </body>
 </html>

@@ -1,12 +1,12 @@
 {
-  "versionCode": 1377,
-  "versionName": "13.11",
-  "apkFile": "TankWar-13.11.apk",
-  "apkUrl": "https://github.com/dakytank/tankwar-updates/releases/download/v13.11/TankWar-13.11.apk",
+  "versionCode": 1415,
+  "versionName": "13.48",
+  "apkFile": "TankWar-13.48.apk",
+  "apkUrl": "https://github.com/dakytank/tankwar-updates/releases/download/v13.48/TankWar-13.48.apk",
   "apkUrls": [
-    "https://github.com/dakytank/tankwar-updates/releases/download/v13.11/TankWar-13.11.apk"
+    "https://github.com/dakytank/tankwar-updates/releases/download/v13.48/TankWar-13.48.apk"
   ],
-  "size": 141991513,
-  "sha256": "5cb2511e94693dd666698737bae38ea3a8066b0186cf7da08f53612c32b72e47",
-  "notes": "1. 新增 BOSS 挑战模式：20 只 BOSS（B-01 ~ B-20）分阶段技能、破盾/护盾/召唤机制齐全；每日 5 次挑战，首通双倍掉落\n2. BOSS 血量与普攻改为按当前编队战力自适应：新手 212 战力打 B-01 约 28 秒，告别满配标定导致新手打不动的问题；顶配数值不变\n3. BOSS 走位/闪避强化：近身高机动环绕、周期换向、侦测弹道侧闪；技能冷却缩短，首领拥有控制抗性\n4. 战斗顶部新增「作战时间」计时器，从 00:00 正常走字\n5. 90 张战车/驾驶员/装备 3D 风格重绘；新增赤红涂装与五系主炮、九套橙红专属弹道\n6. 装备仓库、套装强化、驾驶员招募、伙伴营地、图鉴等界面全面重做；新增钻石货币与 CDK 兑换\n7. 60 张严格网格 3D 战场：水域、桥梁、掩体、火焰地形，Three.js 真 3D 渲染\n8. 新增 App 内自动更新：检测到新版本可直接下载安装，存档保留"
+  "size": 227266517,
+  "sha256": "7d7c4a9651e0acb7edd55ed90666e13bd3ae68a5de7918a308f56b16e0910f70",
+  "notes": "1. 修正并重做新手流程：第 1 关起步、仅 T-01 铁苗、初始驾驶员与新手引导，正常包保留全部正式配置\n2. 背景音乐默认音量下调至 30%，背景音乐与战斗音效保持独立控制\n3. 苏晚与专属战车 T-35「银翼」实装：紫色品质、专属 3D 外观与全炮齐射，银翼随第 10 关剧情入队\n4. BOSS 炮塔实现独立 360° 旋转瞄准，炮弹与技能统一从炮口射出；激光起点按炮口位置校准\n5. 剧情场景与 200 关战场环境对齐：铁锈峡谷、城市废墟、沙暴荒原、霜脊雪原、天空要塞等逐一对应\n6. 新增悬赏通缉海报墙与通缉档案：通关或战力达标后揭榜，20 名赏金首各有独立赏金与立绘\n7. 战斗画面与音效优化：移除房间背景金属敲击声，新增受击打击感、开火后坐力与 BOSS 立体模型\n8. 装备系统扩充：赤红四套传说装备、S-E 载弹量整体 ×10（满配 24+80=104 发）、装备分解与强化重做\n9. 200 关战役、20 只 BOSS、34 名驾驶员、35 辆战车与 3D 战场持续开放，支持覆盖安装保留存档"
 }
